@@ -51,7 +51,7 @@ useEffect(() => {
   const fetchWeather = async () => {
     try {
       const response = await axios.get(
-        "https://api.openweathermap.org/data/2.5/weather?q=Jaipur&appid=139e1b4ee803d681c34716e2b3a9b410&units=metric"
+        "https://api.openweathermap.org/data/2.5/weather?q=YOUR_API_KEY&units=metric"
       );
 
       setWeather(response.data);
